@@ -1,10 +1,12 @@
-# Sierra · Last Signal
+# Sierra · Defend Cuba
 
-[Play Last Signal](https://ilyadonskikh.github.io/sierra_td/)
+[Play Defend Cuba](https://ilyadonskikh.github.io/sierra_td/)
 
-A single-player tower defense mission for desktop and mobile. Keep Felix on the air as eight waves of troops and armored convoys advance through a coastal settlement.
+Defend six radio stations across Cuba in a single-player 3D tower defense campaign for desktop and mobile. Start at Playa Girón and hold off eight waves in each sector to unlock the next one. The final convoy heads for Havana.
 
-## First wave
+The game saves completed sectors and your lighting preference in this browser. You can pause a battle and return to it from the map while the same tab stays open.
+
+## Your first wave
 
 Choose a tower and tap a **+** site. You can also select the site first. Try opening with a Sentry and a Mortar on opposite ends of the first bend. Start the wave when you're ready. Surviving enemies damage the station.
 
@@ -17,6 +19,10 @@ Choose a tower and tap a **+** site. You can also select the site first. Try ope
 
 Tap a built tower to upgrade it, select a priority or sell it for 75% of your investment. Each tower can reach level 3. Use **Radio pulse** once per wave to damage and briefly stun all enemies on the road. The station needs to survive the last tank.
 
+## Camera and controls
+
+Pinch or use the mouse wheel to zoom. Drag to move around the battlefield and tap **1×** to see the entire route. Open **Graphics** from the map or pause menu to choose Daylight, Sunset or Macro lighting for the diorama.
+
 | Action | Keyboard |
 | --- | --- |
 | Select tower type | 1–4 |
@@ -25,6 +31,7 @@ Tap a built tower to upgrade it, select a priority or sell it for 75% of your in
 | Change game speed | F |
 | Cancel selection or pause | Esc |
 | Pause | P |
+| Reset zoom | 0 |
 
 Open `index.html` in a WebGL 2 browser to play offline.
 
