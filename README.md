@@ -4,7 +4,21 @@
 
 Defend six radio stations across Cuba in a single-player 3D tower defense campaign for desktop and mobile. Start at Playa Girón and hold off eight waves in each sector to unlock the next one. The final convoy heads for Havana.
 
-The game saves completed sectors, lighting and sound preferences in this browser. You can pause a battle and return to it from the map while the same tab stays open.
+The game saves completed sectors, your last four tower choices, lighting and sound preferences in this browser. You can pause a battle and return to it from the map while the same tab stays open.
+
+## Choose defenses
+
+Each victory on the way to Havana unlocks a new weapon. You can bring four tower types into a sector. To swap one, tap an available tower and then the checked tower you want to replace. The starting funds pay for individual buildings once you enter the sector. Select **Restart with new defenses** from pause to change the lineup and start over.
+
+| Sector | Weapon available | Cost | New threat |
+| --- | --- | ---: | --- |
+| 02 · Trinidad | Arc Coil chains lightning across three targets | 100 | Sprinter dashes in bursts |
+| 03 · Santa Lucía | Cannon hits vehicles and intact shields twice as hard | 135 | Shield absorbs damage before losing health |
+| 04 · Santiago de Cuba | Flamer covers a short cone | 105 | Medic heals nearby troops |
+| 05 · Cabo San Antonio | Rockets hit a wide area | 160 | Carrier releases two Scouts when destroyed |
+| 06 · Havana | Prism builds up damage on the same target | 175 | Siegebreaker charges at half health |
+
+Open **Units** to inspect all three levels of each tower under **Defenders** and **Arsenal**. The **Specialists** tab shows the five additional enemies and their abilities.
 
 ## Your first wave
 
