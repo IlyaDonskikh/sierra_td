@@ -2,7 +2,9 @@
 
 [Play Defend Cuba](https://ilyadonskikh.github.io/sierra_td/)
 
-Defend six radio stations across Cuba in a single-player 3D tower defense campaign for desktop and mobile. Start at Playa Girón and hold off eight waves in each sector to unlock the next one. The final convoy heads for Havana.
+Defend twelve radio stations across Cuba in a single-player 3D tower defense campaign for desktop and mobile. Start at Playa Girón and hold off eight waves in each sector to unlock the next one. The final convoy heads for the port of Mariel.
+
+The campaign begins at noon. Each first victory moves the clock forward by half an hour as you return to the map. The next battle keeps that light across all eight waves. Sunset falls over Mariel, and the island is back on air at 18:00. Replaying a secured sector leaves the clock unchanged.
 
 The game saves completed sectors, your last four tower choices, lighting and sound preferences in this browser. You can pause a battle and return to it from the map while the same tab stays open.
 
@@ -18,7 +20,18 @@ Each victory on the way to Havana unlocks a new weapon. You can bring four tower
 | 05 · Cabo San Antonio | Rockets hit a wide area | 160 | Carrier releases two Scouts when destroyed |
 | 06 · Havana | Prism builds up damage on the same target | 175 | Siegebreaker charges at half health |
 
-Open **Units** to inspect all three levels of each tower under **Defenders** and **Arsenal**. The **Specialists** tab shows the five additional enemies and their abilities.
+Open **Units** to inspect all three levels of each tower under **Defenders** and **Arsenal**. The **Specialists** and **Elite** tabs show enemy miniatures and their abilities. Locked models appear as dark, distorted voxels until you open their sector.
+
+## The second half of the campaign
+
+| Sector | Threat | Tactic |
+| --- | --- | --- |
+| 07 · Matanzas | Infiltrator | Place defenses within 3.3 m of the road. Splash damage or a pulse reveals hidden targets. |
+| 08 · Cienfuegos | Ironclad | Its plating absorbs 18 damage per hit. Use piercing weapons near the bends. |
+| 09 · Camagüey | Disruptor | It halves reload speed within 3.6 m. Aim from outside the field or stun it. |
+| 10 · Holguín | Dreadnought | Overlap firing ranges so it never gets the 2.4 seconds it needs to recharge. |
+| 11 · Baracoa | Mixed column | Keep long-range fire on the armor and short-range defenses on the pass. |
+| 12 · Mariel | Siegebreaker and Dreadnought | Cover the crossing from two angles. Keep the shield down as the final convoy turns back. |
 
 ## Your first wave
 
