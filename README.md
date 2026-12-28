@@ -4,7 +4,7 @@
 
 Defend six radio stations across Cuba in a single-player 3D tower defense campaign for desktop and mobile. Start at Playa Girón and hold off eight waves in each sector to unlock the next one. The final convoy heads for Havana.
 
-The game saves completed sectors and your lighting preference in this browser. You can pause a battle and return to it from the map while the same tab stays open.
+The game saves completed sectors, lighting and sound preferences in this browser. You can pause a battle and return to it from the map while the same tab stays open.
 
 ## Your first wave
 
@@ -22,6 +22,8 @@ Tap a built tower to upgrade it, select a priority or sell it for 75% of your in
 ## Camera and controls
 
 Pinch or use the mouse wheel to zoom. Drag to move around the battlefield and tap **1×** to see the entire route. Open **Graphics** from the map or pause menu to choose Daylight, Sunset or Macro lighting for the diorama.
+
+The instrumental track *Brisa de Girón* starts when you enter a sector and softens during each wave. Tap the **music note** to toggle just the music or the **speaker** to mute all sound.
 
 | Action | Keyboard |
 | --- | --- |
