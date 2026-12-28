@@ -1,6 +1,6 @@
 # Sierra · Last Signal
 
-Open `index.html` in a WebGL 2 browser to play offline.
+[Play Last Signal](https://ilyadonskikh.github.io/sierra_td/)
 
 A single-player tower defense mission for desktop and mobile. Keep Felix on the air as eight waves of troops and armored convoys advance through a coastal settlement.
 
@@ -26,5 +26,6 @@ Tap a built tower to upgrade it, select a priority or sell it for 75% of your in
 | Cancel selection or pause | Esc |
 | Pause | P |
 
+Open `index.html` in a WebGL 2 browser to play offline.
 
 Other Sierra missions · [Radio Rebelde](https://ilyadonskikh.github.io/sierra/) · [Blackout](https://ilyadonskikh.github.io/sierra_rts/) · [Dead Air](https://ilyadonskikh.github.io/sierra_rpg/)
