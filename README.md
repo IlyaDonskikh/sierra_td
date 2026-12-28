@@ -4,6 +4,10 @@
 
 Defend twelve radio stations across Cuba in a single-player 3D tower defense campaign for desktop and mobile. Start at Playa Girón and hold off eight waves in each sector to unlock the next one. The final convoy heads for the port of Mariel.
 
+Press **Start campaign** to hear Havana's emergency broadcast. After the missile strike, a landing craft approaches Playa Girón. The camera pulls back and you take control of the same beach. Place your first defenses, then press **Start wave 1** when you're ready.
+
+**Skip** goes straight to the beach. Returning players can watch the opening again with **Story** on the map, even with a battle paused. The last victory unlocks the **Final transmission**.
+
 The campaign begins at noon. Each first victory moves the clock forward by half an hour as you return to the map. The next battle keeps that light across all eight waves. Sunset falls over Mariel, and the island is back on air at 18:00. Replaying a secured sector leaves the clock unchanged.
 
 The game saves completed sectors, your last four tower choices, lighting and sound preferences in this browser. You can pause a battle and return to it from the map while the same tab stays open.
