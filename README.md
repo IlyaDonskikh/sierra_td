@@ -1,12 +1,12 @@
 # Sierra · Defend Cuba
 
-[Play Defend Cuba](https://ilyadonskikh.github.io/sierra_td/)
+[Play Defend Cuba](https://ilyadonskikh.github.io/sierra_td/) · [Watch the opening with sound (MP4)](https://ilyadonskikh.github.io/sierra_td/intro.mp4)
 
 Defend twelve radio stations across Cuba in a single-player 3D tower defense campaign for desktop and mobile. Start at Playa Girón and hold off eight waves in each sector to unlock the next one. The final convoy heads for the port of Mariel.
 
-Press **Start campaign** to hear Havana's emergency broadcast. After the missile strike, a landing craft approaches Playa Girón. The camera pulls back and you take control of the same beach. Place your first defenses, then press **Start wave 1** when you're ready.
+Press **Start campaign** to hear Havana's emergency broadcast. After the missile strike, the camera rises and the island turns into the campaign map. Playa Girón is selected for your first mission. Press **Defend sector**, choose your defenses and start the sector.
 
-**Skip** goes straight to the beach. Returning players can watch the opening again with **Story** on the map, even with a battle paused. The last victory unlocks the **Final transmission**.
+**Skip** goes straight to the map. Returning players can watch the opening again with **Story** on the map, even with a battle paused. The last victory unlocks the **Final transmission**.
 
 The campaign begins at noon. Each first victory moves the clock forward by half an hour as you return to the map. The next battle keeps that light across all eight waves. Sunset falls over Mariel, and the island is back on air at 18:00. Replaying a secured sector leaves the clock unchanged.
 
