@@ -26,6 +26,12 @@ Each victory on the way to Havana unlocks a new weapon. You can bring four tower
 
 Open **Units** to inspect all three levels of each tower under **Defenders** and **Arsenal**. The **Specialists** and **Elite** tabs show enemy miniatures and their abilities. Locked models appear as dark, distorted voxels until you open their sector.
 
+## Level 3 specializations
+
+Defend Trinidad to unlock the first pair of upgrades for Sentry. Look for the gold fork in **Choose defenses**. Tap a level 2 tower and select **Specialize** to pause the battle and compare both models. Pick one for that tower. You can put Twin Guns at one bend and an Armor Piercer at the next.
+
+All nine towers have two specializations each. Open **Units** and switch between **3A** and **3B** to see the models and abilities unlocked by your campaign progress. Existing saves count, including when you replay earlier sectors.
+
 ## The second half of the campaign
 
 | Sector | Threat | Tactic |
